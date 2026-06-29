@@ -1,0 +1,13 @@
+
+int x = 10;
+bool flag = true;
+
+int y = x + flag;
+
+z = 5;
+
+if (x) {
+    print(x);
+}
+
+int x = 20;

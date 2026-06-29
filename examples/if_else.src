@@ -1,0 +1,26 @@
+
+int x = 42;
+bool maior = false;
+bool igual = false;
+
+if (x > 50) {
+    maior = true;
+    print(x);
+} else {
+    if (x == 42) {
+        igual = true;
+        print(x);
+    } else {
+        print(x);
+    }
+}
+
+bool a = true;
+bool b = false;
+bool resultado = a && !b;
+
+if (resultado) {
+    print(1);
+} else {
+    print(0);
+}

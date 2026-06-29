@@ -1,0 +1,19 @@
+
+int contador = 1;
+int soma = 0;
+
+while (contador <= 10) {
+    soma = soma + contador;
+    contador = contador + 1;
+}
+
+print(soma);
+
+int a = 100;
+int b = 7;
+int quoc = a / b;
+
+print(quoc);    // 14
+
+int resultado = (3 + 4) * 2 - 1;
+print(resultado); // 13

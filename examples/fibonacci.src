@@ -1,0 +1,19 @@
+// Exemplo 1: Fibonacci iterativo
+// Demonstra: declaração de variáveis, while, operações aritméticas e print
+
+int n = 10;
+int a = 0;
+int b = 1;
+int i = 0;
+int temp = 0;
+
+print(a);
+print(b);
+
+while (i < n - 2) {
+    temp = a + b;
+    a = b;
+    b = temp;
+    print(b);
+    i = i + 1;
+}
